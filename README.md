@@ -5,9 +5,11 @@ CS undergrad focused on building practical software, local AI systems, and inter
 ---
 
 ### What I'm Building
-- **A.U.R.A. 2.0** — A local-first macOS desktop assistant running on `llama-server` and SQLite with voice controls and a built-in focus/cognitive studio.
-- **3-Qubit Quantum Teleportation Simulator** — Interactive browser-based quantum circuit and state visualizer built with React, TypeScript, and Three.js.
+- **A.U.R.A. 2.0** — First project using local llm , kinda jarvis for mac but works offline and private.
 - **Content Authenticity Analyzer** *(WIP)* — Web prototype for detecting promotional patterns and analyzing authenticity in short-form video.
+
+
+   SHIPPING TOOLS FOR CONVENIENCE...
 
 ---
 
