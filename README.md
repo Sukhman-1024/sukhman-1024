@@ -15,7 +15,10 @@ CS undergrad focused on building practical software, local AI systems, and inter
 
 ### Stack & Tools
 **Languages**      ![Languages](https://skillicons.dev/icons?i=py,cpp,java,ts,js)
+
 **Web & 3D**       ![Web & 3D](https://skillicons.dev/icons?i=react,vite,threejs,html,css)
+
+
 **AI & Systems**
 
    ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
