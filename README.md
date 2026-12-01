@@ -10,9 +10,11 @@ CS undergrad focused on building practical software, local AI systems, and inter
 
 
    SHIPPING TOOLS FOR CONVENIENCE...
+
+   
    
 
-Stack & Tools
+**Stack & Tools**
 
 
 **Languages**
