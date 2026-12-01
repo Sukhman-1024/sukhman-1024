@@ -25,11 +25,11 @@ CS undergrad focused on building practical software, local AI systems, and inter
 
 **AI & Systems**
 
-                ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Antigravity](https://img.shields.io/badge/Antigravity-1A73E8?style=for-the-badge&logo=googlegemini&logoColor=white)
+   ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+   ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+   ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+   ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+   ![Antigravity](https://img.shields.io/badge/Antigravity-1A73E8?style=for-the-badge&logo=googlegemini&logoColor=white)
 
 
 
