@@ -17,11 +17,9 @@ CS undergrad focused on building practical software, local AI systems, and inter
 
 
 
-**Languages**
-              ![Languages](https://skillicons.dev/icons?i=py,cpp,java,ts,js)
+**Languages**      ![Languages](https://skillicons.dev/icons?i=py,cpp,java,ts,js)
 
-**Web & 3D**
-              ![Web & 3D](https://skillicons.dev/icons?i=react,vite,threejs,html,css)
+**Web & 3D**       ![Web & 3D](https://skillicons.dev/icons?i=react,vite,threejs,html,css)
 
 **AI & Systems**
 
