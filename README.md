@@ -1,6 +1,6 @@
 ### Hey, I'm Sukhmandeep
 
-CS undergrad at **VIT Chennai** focused on building practical software, local AI systems, and interactive web tools. I like breaking down how things work under the hood and shipping clean projects.
+CS undergrad focused on building practical software, local AI systems, and interactive web tools. I like breaking down how things work under the hood and shipping clean projects.
 
 ---
 
